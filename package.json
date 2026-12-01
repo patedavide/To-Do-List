@@ -2,11 +2,13 @@
   "dependencies": {
     "d": "^1.0.2",
     "ejs": "^3.1.10",
-    "express": "^4.19.2",
+    "hono": "^4.13.23",
     "mysql2": "^3.11.0",
     "node-fetch": "^3.3.2",
     "nodemon": "^3.1.7",
-    "router": "^1.3.8",
-    "sqlite3": "^5.1.7"
+    "router": "^1.3.8"
+  },
+  "devDependencies": {
+    "wrangler": "^4.170.0"
   }
 }
